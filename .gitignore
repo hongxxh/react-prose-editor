@@ -1,0 +1,6 @@
+dist/
+demo-dist/
+node_modules/
+*.tsbuildinfo
+*.tgz
+.DS_Store

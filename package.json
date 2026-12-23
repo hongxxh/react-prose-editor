@@ -1,0 +1,91 @@
+{
+  "name": "react-prose-editor",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "version": "0.1.1",
+  "description": "ProseMirror-based React 19 rich text editor with built-in lightweight UI and extensible plugin system",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css",
+    "**/*.less"
+  ],
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "preview:demo": "vite preview --mode demo --outDir demo-dist",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "prosemirror-commands": ">=1.3.0",
+    "prosemirror-history": ">=1.2.0",
+    "prosemirror-keymap": ">=1.2.0",
+    "prosemirror-model": ">=1.16.0",
+    "prosemirror-schema-basic": ">=1.2.0",
+    "prosemirror-schema-list": ">=1.2.0",
+    "prosemirror-state": ">=1.3.0",
+    "prosemirror-tables": ">=1.1.0",
+    "prosemirror-transform": ">=1.4.0",
+    "prosemirror-view": ">=1.23.0",
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
+  },
+  "devDependencies": {
+    "@ant-design/icons": "^5.6.1",
+    "@ant-design/v5-patch-for-react-19": "^1.0.3",
+    "@types/katex": "^0.16.8",
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/turndown": "^5.0.6",
+    "@vitejs/plugin-react": "^4.3.4",
+    "antd": "^5.29.3",
+    "katex": "^0.19.1",
+    "less": "^4.2.0",
+    "markdown-it": "^15.2.1",
+    "prosemirror-commands": "^1.6.2",
+    "prosemirror-history": "^1.4.1",
+    "prosemirror-keymap": "^1.2.2",
+    "prosemirror-model": "^1.23.0",
+    "prosemirror-schema-basic": "^1.2.3",
+    "prosemirror-schema-list": "^1.4.1",
+    "prosemirror-state": "^1.4.3",
+    "prosemirror-tables": "^1.6.2",
+    "prosemirror-transform": "^1.10.2",
+    "prosemirror-view": "^1.34.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "turndown": "^7.2.5",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-dts": "^4.5.0"
+  },
+  "keywords": [
+    "rich-text",
+    "editor",
+    "prosemirror",
+    "react",
+    "wysiwyg"
+  ]
+}
