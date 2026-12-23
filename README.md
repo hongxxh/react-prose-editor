@@ -6,6 +6,7 @@
 
 基于 [ProseMirror](https://prosemirror.net/) + [React](https://react.dev/) 19 的富文本编辑器组件库（**内置轻量 UI 组件与插件扩展机制**），支持标题、列表、引用、代码块、表格、图片、链接、对齐、行高、首行缩进、字号/字体、颜色/背景色、全屏、HTML 源码编辑，以及自定义 Schema 节点扩展。
 
+- **在线 Demo 演示**：<https://hongxxh.github.io/richeditor/>
 - **npm 包地址**：<https://www.npmjs.com/package/react-prose-editor>
 - **内核与文档跳转**：底层使用 ProseMirror，相关概念与本库 Props 映射、官方文档链接见下文 [ProseMirror 内核说明与官方文档链接](#prosemirror-内核说明与官方文档链接)。
 
@@ -23,6 +24,7 @@ npm install            # 安装本地开发与 demo 依赖
 
 npm run dev            # 启动交互式 demo 开发服务器（默认 http://localhost:5173）
 npm run build:demo     # 构建静态 demo 到 demo-dist/（可用 npm run preview:demo 预览）
+npm run deploy:demo    # 构建 demo 并发布到 origin 的 gh-pages 分支（用于 GitHub Pages 在线演示）
 npm run typecheck      # TypeScript 类型检查（覆盖 src 与 demo）
 npm run build          # 构建 npm 库产物到 dist/
 npm pack               # 生成 .tgz 包（prepack 会自动先执行 npm run build）

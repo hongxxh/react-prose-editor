@@ -32,6 +32,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "build:demo": "vite build --mode demo",
+    "deploy:demo": "node scripts/deploy-demo.mjs",
     "preview:demo": "vite preview --mode demo --outDir demo-dist",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "prepack": "npm run build"
